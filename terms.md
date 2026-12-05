@@ -5,7 +5,7 @@ permalink: /terms/
 
 # Nyte Gallery Terms of Service
 
-**Effective date:** 10 November 2026
+**Effective date:** 5 December 2026
 
 These terms apply to your use of Nyte Gallery, an Android app made by **Nytefall Interactive** ("we", "us").
 By installing or using the app, you agree to them.
@@ -35,8 +35,8 @@ App updates are free for buyers.
 
 - **Backups are your responsibility.** Photos in the vault can only be opened on the phone that stored them. If
   you uninstall the app, clear its storage, reset or lose the phone, the photos are lost unless you made a backup.
-- **Remember your passwords.** We cannot recover a backup password, an app lock method, an encryption key or any
-  photo. A backup file cannot be opened without its password.
+- **Remember your passwords and recovery code.** We cannot recover a backup password, an app lock method, a
+  recovery code, an encryption key or any photo. A backup file cannot be opened without its password.
 - Keep your backup files somewhere safe. Anyone who has a backup file and its password can open the photos in it.
 - Only store content you have the right to store, and use the app in line with the law.
 
@@ -48,7 +48,8 @@ rooted, modified or compromised device.
 ## 5. Third-party services
 
 Services you choose to use with the app, such as a cloud drive for backup files, are covered by their own terms.
-The app itself does not connect to the internet.
+The privacy policy and terms pages are hosted on GitHub Pages and are covered by GitHub's terms. The app itself
+does not connect to the internet.
 
 ## 6. No warranty
 
