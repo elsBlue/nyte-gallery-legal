@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Nyte Gallery Privacy Policy
 
-**Effective date:** 5 December 2026
+**Effective date:** 11 December 2026
 
 Nyte Gallery is a private photo vault for Android, made by **Nytefall Interactive** ("we", "us").
 This policy explains what happens to your information when you use the app.
@@ -21,7 +21,7 @@ This policy explains what happens to your information when you use the app.
 ## Photos you move into the vault
 
 Photos you move into Nyte Gallery are encrypted (AES-256-GCM) and stored in the app's private storage on your
-device. The encryption key is kept in the Android Keystore on your phone and cannot be exported. We do not run
+device. The encryption key is protected by a key in the Android Keystore on your phone, which cannot be exported. We do not run
 servers that receive your photos, and we cannot see them.
 
 Photo names, dates, the folders you create (their names, order, creation date and cover photo) and Trash status
